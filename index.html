@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FELIZ ANIVERSÁRIOOOOO!🎉</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      padding: 50px 20px;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: normal;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.2);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 500px;
+      margin: auto;
+      backdrop-filter: blur(10px);
+    }
+
+    .button {
+      margin-top: 20px;
+      padding: 15px 25px;
+      background: white;
+      color: #ff6b81;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: #ffe6ea;
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 20px;
+      font-size: 18px;
+    }
+
+    .emoji {
+      font-size: 2em;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎂 Parabéns, Amanda! 🎉</h1>
+    <h2>Um dia especial para uma pessoa especial 💖</h2>
+
+    <div class="card">
+      <p>
+        Querida Amanda,<br><br>
+        Mais um ano se completando e fico extremamente feliz de ser sua amiga e te parabenizar💕 Te desejo sempre muita alegria, sonhos realizados e saúde.
+      </p>
+
+      <button class="button" onclick="showMessage()">Clique aqui!🎁</button>
+
+      <div id="surprise" class="hidden">
+        ✨ Você merece o mundo, nunca se esqeça disso!✨
+       
+        <div class="emoji">💖🎈</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("surprise").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
